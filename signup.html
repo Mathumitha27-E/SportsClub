@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign Up</title>
+  <link rel="stylesheet" href="signup.css">
+  <script>
+    function ourform(){
+      let X = document.forms["Sportsclub form"]["fullname"].value;
+    if(X == ""|| X=="abc"){
+    alert(" Your Full name is required");
+    return false;
+}
+let Y = document.forms["Sportsclub form"]["email"].value;
+    if(Y == ""|| Y=="abc"){
+    alert("Please enter your valid email");
+    return false;
+}
+let Z = document.forms["Sportsclub form"]["username"].value;
+    if(Z == ""|| Z=="abc"){
+    alert("Username is required for registration");
+    return false;
+}
+
+let N = document.forms["Sportsclub form"]["gender"].value;
+    if(N == ""|| N=="Select"){
+    alert("Please select your gender");
+    return false;
+}
+let O = document.forms["Sportsclub form"]["password"].value;
+    if(O == ""|| O=="abc"){
+    alert("To signup, please create your password");
+    return false;
+}
+let P = document.forms["Sportsclub form"]["confirm-password"].value;
+    if(P == ""|| P=="abc"){
+    alert("To signup, please confirm your password");
+    return false;
+}
+else
+return true;
+    }
+    
+  </script>
+</head>
+<body>
+  <div class="signup-container">
+    <h2>Create Account</h2>
+    <form name="Sportsclub form">
+      <div class="form-group">
+        <label for="fullname">Full Name</label>
+        <input type="text" id="fullname" name="fullname" required />
+      </div>
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" required />
+      </div>
+      <div class="form-group">
+        <label for="username">Username</label>
+        <input type="text" id="username" name="username" required />
+      </div>
+      <div class="form-group">
+        <label for="dob">Date of Birth (Optional) </label>
+        <input type="date" id="dob" name="dob" required />
+      </div>
+      <div class="form-group">
+        <label for="gender">Gender</label>
+        <select id="gender" name="gender" required>
+          <option value=>--Select--</option>
+          <option value="male">Male</option>
+          <option value="female">Female</option>
+          <option value="other">Other</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" required />
+      </div>
+      <div class="form-group">
+        <label for="confirm-password">Confirm Password</label>
+        <input type="password" id="confirm-password" name="confirm-password" required />
+      </div>
+      <button type="submit" class="signup-button" onclick="ourform()">Sign Up</button><br><br>
+    </form>
+    <div class="terms">
+    <a href="trems.html">Terms and conditions</a>
+    </div>
+    <div class="login-link">
+      Already have an account? <a href="sportslogin.html">Log in</a>
+    </div>
+  
+  </div>
+</body>
+</html>

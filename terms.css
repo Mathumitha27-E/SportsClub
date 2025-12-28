@@ -1,0 +1,108 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-size: 1.3rem;
+    background-image: url("/Users/vijay/mathu/termsbck.jpg");
+    background-size: 100vw 100vh;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: white;
+}
+
+nav{
+    width: 100%;
+    background-color: black;
+    background:transparent;
+    backdrop-filter: blur(20px);
+    position: fixed;
+    top: 0;
+    padding:20px;
+    z-index: 1;
+}    
+.nav-item, .flex{
+    display:flex;
+    gap: 1rem;
+}
+.icon{
+    font-size: 32px;
+    color: #ff7b00;
+    text-shadow: 3px 1px 1px black;
+}
+.nav-item a{
+    font: inherit;
+    text-decoration: none;
+    color: white;
+}
+.nav-item a:hover{
+    
+    border-radius: 3px;
+    color: #ff7b00;
+    text-shadow: 3px 1px 3px black;   
+}
+.nav-item{
+    margin-left:240px;
+}
+.nav-item li{
+    list-style-type: none;
+}
+.nav-right{
+    margin-left: 230px;
+}
+.nav-right a{
+    font: inherit;
+    text-decoration: none;
+    color: black;
+    background-color: #ff7b00;
+    padding: 3px;
+    border-radius: 5px;
+}
+.nav-right a:hover{
+    color:#ff7b00;
+    background-color: white;
+}
+.container{
+    margin: 80px 100px 70px 100px;
+    padding: 3rem 5rem; 
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    border-radius: 10px;
+    background: transparent;
+    backdrop-filter: blur(20px); 
+    line-height: 30px;
+}
+.container h1{
+    text-align: center;
+    color: #ff7b00;
+    text-shadow: 3px 3px 5px black;
+}
+.container p{
+    text-align: center;
+    margin-top: 5px;
+}
+.title{
+    padding-left: 30px;
+    color: orange;
+    text-shadow: 2px 2px 5px black;
+}
+.description{
+    padding-left: 55px;
+}
+.container ul li{
+    padding-left: 100px;
+    list-style-position: inside;
+}
+dd, li{
+    text-shadow: 2px 2px 3px black;
+}
+footer {
+  text-align: center;
+  padding: 20px;
+  background: transparent;
+  backdrop-filter: blur(30px);
+  color: orange;
+  font-size: 28px;
+  text-shadow: 2px 2px 5px black;
+  font-weight: bold;
+}

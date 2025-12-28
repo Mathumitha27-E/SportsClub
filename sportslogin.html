@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login Page</title>
+  <link rel="stylesheet" href="sportslogin.css">
+  <script>
+    function ourform(){
+      let X = document.forms["Sportsclub form"]["username"].value;
+    if(X == ""){
+    alert("To login, enter your valid username or Email");
+    return false;
+}
+let Y = document.forms["Sportsclub form"]["password"].value;
+    if(Y == ""){
+    alert("Please enter your valid password");
+    return false;
+}
+else
+return true;
+    }
+    </script>
+</head>
+<body>
+  <div class="login-container">
+    <h2>SP⚽RTS CLUB</h2>
+    <form name="Sportsclub form" action="sportshome.html">
+      <div class="form-group">
+        <label for="username">Username or Email</label>
+        <input type="text" id="username" name="username" required />
+      </div>
+
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" required />    
+      </div>
+      
+
+      <button type="submit" class="login-button" onclick="ourform()">Login</button><br><br>
+    </form>
+    <div class="forgot">
+      <a  href="reset.html">Forgot Password</a>
+      </div>
+
+    <div class="footer">
+      Don't have an account? <a href="signup.html">Sign up</a>
+    </div>
+  </div>
+</body>
+</html>

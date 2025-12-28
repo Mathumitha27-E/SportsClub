@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Reset Password</title>
+  <link rel="stylesheet" href="reset.css">
+  <script>
+    function ourform(){
+      let X = document.forms["Sportsclub form"]["Security code"].value;
+    if(X == ""){
+    alert("Your answer must be filled");
+    return false;
+}
+let Y = document.forms["Sportsclub form"]["new-password"].value;
+    if(Y == ""){
+    alert("Please enter your new password");
+    return false;
+}
+let Z = document.forms["Sportsclub form"]["confirm-password"].value;
+    if(Z == ""){
+    alert("Please confirm your new password");
+    return false;
+}
+else
+return true;
+    }
+    </script>
+</head>
+<body>
+
+  <div class="reset-container">
+    <h2>Reset Password</h2>
+    <form name="Sportsclub form" action="sportslogin.html">
+      <div class="form-group">
+        <label for="Security code">What is your favourite number?</label> 
+        <input type="number" id="Security code" name="Security code" required>
+      </div>
+      <div class="form-group">
+        <label for="new-password">New Password</label>
+        <input type="password" id="new-password" name="new-password" required />
+      </div>
+      <div class="form-group">
+        <label for="confirm-password">Confirm Password</label>
+        <input type="password" id="confirm-password" name="confirm-password" required />
+      </div>
+      <button type="submit" class="btn" onclick="ourform()">Reset Password</button>
+    </form>
+    <div class="message">Enter your new password above</div>
+  </div>
+
+</body>
+</html>

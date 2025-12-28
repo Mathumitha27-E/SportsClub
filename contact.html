@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact - Sportsclub</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f4f4f4;
+      color: #333;
+    }
+
+    header {
+      background-color: #222;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav {
+      background-color: #444;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #ffcc00;
+      
+    }
+
+    main {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 20px;
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      color: #1a1a1a;
+      margin-bottom: 15px;
+    }
+
+    p {
+      line-height: 1.6;
+    }
+
+    .contact-info {
+      margin-top: 20px;
+    }
+
+    .contact-info div {
+      margin-bottom: 10px;
+    }
+
+    form {
+      margin-top: 30px;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      box-sizing: border-box;
+      font-size: 16px;
+    }
+
+    button {
+      background-color: #222;
+      color: white;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #ffcc00;
+      color: #222;
+    }
+
+    .socialmedia-links {
+      margin-top: 30px;
+    }
+
+    .socialmedia-links a {
+      margin-right: 15px;
+      text-decoration: none;
+      color: #444;
+      font-weight: bold;
+    }
+
+    .social-links a:hover {
+      color: #ffcc00;
+    }
+
+    footer {
+      background-color: #222;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+   nav a.active {
+  background-color: white;
+  border-radius: 10px;
+  padding: 5px 10px 5px 10px;
+  color:black;
+}
+
+nav a:hover:not(.active) 
+{background-color: #ddd;}
+  </style>
+</head>
+<body>
+  <header><h1>Contact Us</h1></header>
+  <nav>
+    <a  class="link" href="sportshome.html">Home</a>
+    <a class="link" href="football.html">Football</a>
+    <a class="link"   href="cricket.html">Cricket</a>
+    <a class="link"  href="basketball.html">Basketball</a>
+    <a class="active" href="contact.html">Contact</a>
+  </nav>
+
+  <main>
+    <section>
+      <h2>We'd love to hear from you!</h2>
+      <p>If you have any questions, suggestions, or partnership opportunities, feel free to reach out to us. Our team will respond as soon as possible.</p>
+
+      <div class="contact-info">
+        <div><strong>Email:</strong> support@sportszone.com</div>
+        <div><strong>Phone:</strong> +91 98765 43210</div>
+        <div><strong>Address:</strong> 07 Sportsclub, Ecity Bangalore, India</div>
+      </div>
+
+      <form>
+        <h3>Contact Form</h3>
+        <label for="name">Your Name</label>
+        <input type="text" id="name" placeholder="Enter your name" required>
+
+        <label for="email">Your Email</label>
+        <input type="email" id="email" placeholder="Enter your email" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" rows="5" placeholder="Type your message here..." required></textarea>
+
+        <button type="submit">Send Message</button>
+      </form>
+
+      <div class="socialmedia-links">
+        <h3>Follow us on</h3>
+        <a href="#">Instagram</a>
+        <a href="#">Twitter</a>
+        <a href="#">Facebook</a>
+        <a href="#">YouTube</a>
+      </div>
+    </section>
+  </main>
+
+  <footer><p>© 2025 Sportsclub. All Rights Reserved.</p></footer>
+</body>
+</html>

@@ -1,0 +1,183 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: black;
+    color: white;
+
+}
+
+.navbar {
+    background-color: #141414;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.logo {
+    color: yellow;
+    font-size: 28px;
+    font-weight: bold;
+    text-shadow: 1px 1px 4px red;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    margin: 10px 0;
+}
+
+.nav-links, li a {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    transition: color 0.3s;
+}
+
+.nav-links, li a:hover {
+    color: yellow;
+}
+
+.nav-buttons a {
+    margin-left: 15px;
+    color: yellow;
+    font-size: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.nav-buttons a:hover {
+    background-color: yellow;
+    color: black;
+}
+
+.container {
+    
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 80%;
+  margin: auto;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.text-content {
+  flex: 1;
+}
+
+.text-content h2 {
+  font-size: 2rem;
+  color: white;
+}
+.text-content h1 {
+  font-size: 4rem;
+  color: yellow;
+  text-shadow: 2px 2px 5px orange;
+  margin-bottom: 10px;
+}
+
+.text-content p {
+  font-size: 1.5rem;
+  color: white;
+}
+.text-content button{
+    margin: 30px 150px;
+    background-color: yellow;
+    border: none;
+    border-radius: 10px;
+    padding: 10px;
+    font-size: 20px;
+    cursor: pointer;
+}
+.text-content button:hover{
+    background-color: rgba(255, 255, 0, 0.7) ;
+}
+.image-content {
+  flex: 1;
+  text-align: right;
+}
+
+.image-content img {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+}
+
+.container-2 {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 50px auto;
+    max-width: 80%;
+    height: 90vh;
+      
+    }
+    .container-2 div{
+        border: 100px soid yellow;
+    }
+
+    .image-box {
+      text-align: center;
+      width: 25%;
+      height: 500px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      background: black;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .image-box:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
+
+    .image-box img {
+      width: 100%;
+      height: 100%;
+      border-radius: 10px;
+      transition: transform 0.3s ease;
+    }
+
+    .image-box:hover img {
+      cursor: pointer;
+      transform: scale(1.05);
+    }
+
+    .image-box h3 {
+      margin-top: 15px;
+      color: white;
+      transition: color 0.3s ease;
+    }
+
+    .image-box:hover h3 {
+      color: yellow;
+    }
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #141414;
+  color: #ccc;
+}
+nav a.active {
+  background-color: white;
+  border-radius: 10px;
+  padding: 5px 20px 4px 20px;
+  color:black;
+}
+
+nav a:hover:not(.active) 
+{background-color:none;}
